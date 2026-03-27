@@ -1,0 +1,57 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Desafios.gd" id="1"]
+
+[node name="Desafios" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Fondo" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.96, 0.945, 0.91, 1)
+
+[node name="TopBar" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 16.0
+offset_top = 10.0
+offset_right = -16.0
+offset_bottom = 50.0
+theme_override_constants/separation = 12
+
+[node name="BtnVolver" type="Button" parent="TopBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(90, 36)
+text = "< Volver"
+
+[node name="LblTitulo" type="Label" parent="TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Desafios"
+theme_override_font_sizes/font_size = 26
+theme_override_colors/font_color = Color(0.176, 0.11, 0.035, 1)
+
+[node name="LblModo" type="Label" parent="TopBar"]
+layout_mode = 2
+text = ""
+theme_override_font_sizes/font_size = 13
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 55.0
+
+[node name="Mapa" type="Control" parent="Scroll"]
+layout_mode = 2
+custom_minimum_size = Vector2(600, 800)
+
+[connection signal="pressed" from="TopBar/BtnVolver" to="." method="_on_btn_volver_pressed"]

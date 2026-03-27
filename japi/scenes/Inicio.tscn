@@ -1,0 +1,189 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Inicio.gd" id="1"]
+
+[node name="Inicio" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Fondo" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(1, 0.973, 0.929, 1)
+
+[node name="Contenido" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -260.0
+offset_top = -260.0
+offset_right = 260.0
+offset_bottom = 260.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+theme_override_constants/separation = 16
+
+[node name="LogoFila" type="HBoxContainer" parent="Contenido"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 14
+
+[node name="LogoImg" type="TextureRect" parent="Contenido/LogoFila"]
+layout_mode = 2
+custom_minimum_size = Vector2(80, 80)
+stretch_mode = 5
+visible = false
+
+[node name="LblLogo" type="Label" parent="Contenido/LogoFila"]
+layout_mode = 2
+text = "JAPI"
+theme_override_font_sizes/font_size = 78
+theme_override_colors/font_color = Color(0.91, 0.518, 0.29, 1)
+
+[node name="TagLine" type="Label" parent="Contenido"]
+layout_mode = 2
+text = "Juegos Analogicos para Ingeniar"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.545, 0.369, 0.235, 1)
+
+[node name="Separador" type="HSeparator" parent="Contenido"]
+layout_mode = 2
+theme_override_colors/separator_color = Color(0.878, 0.82, 0.69, 1)
+
+[node name="LblModoTitulo" type="Label" parent="Contenido"]
+layout_mode = 2
+text = "Como quieres jugar?"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.176, 0.11, 0.035, 1)
+
+[node name="FilaModos" type="HBoxContainer" parent="Contenido"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 24
+
+[node name="CardFacil" type="PanelContainer" parent="Contenido/FilaModos"]
+layout_mode = 2
+custom_minimum_size = Vector2(175, 105)
+mouse_filter = 0
+
+[node name="VBox" type="VBoxContainer" parent="Contenido/FilaModos/CardFacil"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="LblNombre" type="Label" parent="Contenido/FilaModos/CardFacil/VBox"]
+layout_mode = 2
+text = "Modo Facil"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.357, 0.659, 0.357, 1)
+
+[node name="LblDesc" type="Label" parent="Contenido/FilaModos/CardFacil/VBox"]
+layout_mode = 2
+text = "Cada tarjeta mueve al robot de inmediato."
+autowrap_mode = 3
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.55, 0.48, 0.38, 1)
+
+[node name="CardDificil" type="PanelContainer" parent="Contenido/FilaModos"]
+layout_mode = 2
+custom_minimum_size = Vector2(175, 105)
+mouse_filter = 0
+
+[node name="VBox" type="VBoxContainer" parent="Contenido/FilaModos/CardDificil"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="LblNombre" type="Label" parent="Contenido/FilaModos/CardDificil/VBox"]
+layout_mode = 2
+text = "Modo Dificil"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.851, 0.31, 0.239, 1)
+
+[node name="LblDesc" type="Label" parent="Contenido/FilaModos/CardDificil/VBox"]
+layout_mode = 2
+text = "Arma la secuencia completa y ejecuta al final."
+autowrap_mode = 3
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.55, 0.48, 0.38, 1)
+
+[node name="BotonesFila" type="VBoxContainer" parent="Contenido"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="BtnDesafios" type="Button" parent="Contenido/BotonesFila"]
+layout_mode = 2
+custom_minimum_size = Vector2(320, 58)
+size_flags_horizontal = 4
+text = "DESAFIOS"
+theme_override_font_sizes/font_size = 22
+
+[node name="BtnCustom" type="Button" parent="Contenido/BotonesFila"]
+layout_mode = 2
+custom_minimum_size = Vector2(280, 42)
+size_flags_horizontal = 4
+text = "MIS DESAFIOS"
+theme_override_font_sizes/font_size = 15
+visible = false
+
+[node name="BtnTutorial" type="Button" parent="Contenido/BotonesFila"]
+layout_mode = 2
+custom_minimum_size = Vector2(320, 58)
+size_flags_horizontal = 4
+text = "COMENZAR TUTORIAL"
+theme_override_font_sizes/font_size = 22
+
+[node name="Esquina" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -340.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = 42.0
+grow_horizontal = 0
+alignment = 2
+theme_override_constants/separation = 8
+
+[node name="BtnCreditos" type="Button" parent="Esquina"]
+layout_mode = 2
+custom_minimum_size = Vector2(80, 28)
+text = "Creditos"
+theme_override_font_sizes/font_size = 11
+
+[node name="BtnRepTutorial" type="Button" parent="Esquina"]
+layout_mode = 2
+custom_minimum_size = Vector2(110, 28)
+text = "Repetir tutorial"
+theme_override_font_sizes/font_size = 11
+visible = false
+
+[node name="BtnSkin" type="Button" parent="Esquina"]
+layout_mode = 2
+custom_minimum_size = Vector2(100, 28)
+text = "Skin: Robot"
+theme_override_font_sizes/font_size = 11
+
+[connection signal="gui_input" from="Contenido/FilaModos/CardFacil" to="." method="_on_card_facil_input"]
+[connection signal="gui_input" from="Contenido/FilaModos/CardDificil" to="." method="_on_card_dificil_input"]
+[connection signal="pressed" from="Contenido/BotonesFila/BtnDesafios" to="." method="_on_btn_desafios"]
+[connection signal="pressed" from="Contenido/BotonesFila/BtnCustom" to="." method="_on_btn_custom"]
+[connection signal="pressed" from="Contenido/BotonesFila/BtnTutorial" to="." method="_on_btn_tutorial"]
+[connection signal="pressed" from="Esquina/BtnCreditos" to="." method="_on_btn_creditos"]
+[connection signal="pressed" from="Esquina/BtnRepTutorial" to="." method="_on_btn_rep_tutorial"]
+[connection signal="pressed" from="Esquina/BtnSkin" to="." method="_on_btn_skin"]
